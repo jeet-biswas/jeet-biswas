@@ -52,7 +52,7 @@ flow, current limitations, and next engineering steps.
 [Repository](https://github.com/jeet-biswas/chatbot) · [Implementation notes](docs/projects/chatbot.md)
 
 <details>
-<summary>More projects — computer vision, web foundations, Unity, and ML</summary>
+<summary>More projects — array algorithms, computer vision, web foundations, Unity, and ML</summary>
 
 | Project | Implemented scope | Source |
 |---|---|---|
