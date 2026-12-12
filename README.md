@@ -20,6 +20,7 @@ algorithm implementations, with an emphasis on clear behavior and testable code.
 ## Selected work
 
 [Browse the project index](docs/project-index.md) for implementation scope and source links.
+Each write-up separates what is implemented from what is planned.
 
 ### Filewise — document extraction
 
