@@ -43,7 +43,7 @@ complexity, and edge cases explicit.
 
 ### JeetGPT — hosted AI chat
 
-**Prototype · Streamlit . LangChain · Hugging Face**
+**Prototype · Streamlit · LangChain · Hugging Face**
 
 A chat interface connected to a hosted language model, with environment-based
 configuration and session history for display. The write-up covers the request
