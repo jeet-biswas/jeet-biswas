@@ -54,12 +54,12 @@ flow, current limitations, and next engineering steps.
 <details>
 <summary>More projects — computer vision, web foundations, Unity, and ML</summary>
 
-| Project | Implemented scope |
-|---|---|
-| [Computer vision](docs/projects/computer-vision.md) | OpenCV notebook exercises using pretrained face detectors and bounding-box visualization. |
-| [ECG application foundation](docs/projects/ecg-foundation.md) | React/Firebase authentication and a FastAPI scaffold; model work is planned. |
-| [Unity prototypes](docs/projects/unity.md) | C# exercises in movement, physics, collision handling, and game state. |
-| [ML fundamentals](docs/projects/ml-fundamentals.md) | Perceptron experiments, decision regions, and Pandas exploration. |
+| Project | Implemented scope | Source |
+|---|---|---|
+| [Computer vision](docs/projects/computer-vision.md) | OpenCV notebook exercises using pretrained face detectors and bounding-box visualization. | [face_detection](https://github.com/jeet-biswas/face_detection) |
+| [ECG application foundation](docs/projects/ecg-foundation.md) | React/Firebase authentication and a FastAPI scaffold; model work is planned. | [ECG_analysis](https://github.com/jeet-biswas/ECG_analysis) |
+| [Unity prototypes](docs/projects/unity.md) | C# exercises in movement, physics, collision handling, and game state. | [Endless-Runner-Game](https://github.com/jeet-biswas/Endless-Runner-Game) |
+| [ML fundamentals](docs/projects/ml-fundamentals.md) | Perceptron experiments, decision regions, and Pandas exploration. | [python](https://github.com/jeet-biswas/python) |
 
 </details>
 
