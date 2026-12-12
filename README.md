@@ -101,7 +101,8 @@ For project questions or collaboration discussions, email
 **[jeetbiswas816@gmail.com](mailto:jeetbiswas816@gmail.com)**.
 
 Include the project link and what you would like to build or improve. For a bug
-report, open an issue in the relevant repository with steps to reproduce it.
+report, open an issue in the relevant repository with steps to reproduce it
+and the behavior you expected.
 
 <details>
 <summary>About this profile repository</summary>
