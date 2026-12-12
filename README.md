@@ -29,7 +29,7 @@ Connected TXT, DOCX, and digital PDF extraction to a Drive-backed Chrome extensi
 through a local API. The contribution includes account-scoped text previews,
 extraction status, and retries.
 
-[Project write-up](docs/projects/filewise.md) · [Merged PR #20](https://github.com/SiddharthaGanguli/multimodal-smart-file-organizer/pull/20)
+[Project write-up](docs/projects/filewise.md) · [Upstream project](https://github.com/SiddharthaGanguli/multimodal-smart-file-organizer) · [Merged PR #20](https://github.com/SiddharthaGanguli/multimodal-smart-file-organizer/pull/20)
 
 ### DSA — algorithms and problem solving
 
