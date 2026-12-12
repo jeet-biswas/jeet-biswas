@@ -109,7 +109,8 @@ and the behavior you expected.
 
 The [project index](docs/project-index.md) is generated from reviewed metadata.
 [Automated checks](https://github.com/jeet-biswas/jeet-biswas/actions/workflows/profile-checks.yml)
-validate local links, image descriptions, and SVG assets.
+validate local links, image descriptions, and SVG assets. Regression tests cover
+the link checker and the project catalog renderer.
 
 [Editing and validation guide](docs/profile-maintenance.md)
 
