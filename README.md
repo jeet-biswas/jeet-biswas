@@ -74,7 +74,7 @@ Tools used across the [project collection](docs/project-index.md):
 | AI integrations and experiments | LangChain, Hugging Face, scikit-learn, Pandas |
 | Computer vision and notebooks | OpenCV, Matplotlib, Jupyter |
 | Web development | JavaScript, React, Vite, Firebase |
-| Gameplay prototypes | C#, Unity |
+| Gameplay prototypes | C#, Unity, WebGL builds |
 | Development workflow | Git, GitHub Actions, Python unittest |
 
 ## Engineering approach
