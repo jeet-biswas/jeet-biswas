@@ -117,3 +117,5 @@ the link checker and the project catalog renderer.
 Last reviewed: December 2026.
 
 </details>
+
+[Back to top](#jeet-biswas)
