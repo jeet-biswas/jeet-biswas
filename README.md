@@ -56,6 +56,7 @@ flow, current limitations, and next engineering steps.
 
 | Project | Implemented scope | Source |
 |---|---|---|
+| Array patterns | 486 array algorithms in Python with explanations, complexity notes, and 1458 deterministic tests. | [array-patterns-python](https://github.com/jeet-biswas/array-patterns-python) |
 | [Computer vision](docs/projects/computer-vision.md) | OpenCV notebook exercises using pretrained face detectors and bounding-box visualization. | [face_detection](https://github.com/jeet-biswas/face_detection) |
 | [ECG application foundation](docs/projects/ecg-foundation.md) | React/Firebase authentication and a FastAPI scaffold; model work is planned. | [ECG_analysis](https://github.com/jeet-biswas/ECG_analysis) |
 | [Unity prototypes](docs/projects/unity.md) | C# exercises in movement, physics, collision handling, and game state. | [Endless-Runner-Game](https://github.com/jeet-biswas/Endless-Runner-Game) |
