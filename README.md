@@ -33,7 +33,7 @@ extraction status, and retries.
 
 ### DSA — algorithms and problem solving
 
-**Learning library · Python · Standard-library tests**
+**Learning library · Python · unittest**
 
 Reusable implementations of binary search, prefix sums, two pointers, sliding
 windows, sorting, stacks, and queues. The exercises make input assumptions,
