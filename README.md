@@ -114,4 +114,6 @@ the link checker and the project catalog renderer.
 
 [Editing and validation guide](docs/profile-maintenance.md)
 
+Last reviewed: December 2026.
+
 </details>
