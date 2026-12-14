@@ -50,6 +50,11 @@ Reusable implementations of binary search, prefix sums, hashing, two pointers,
 sliding windows, sorting, stacks, and queues. The exercises make input assumptions,
 complexity, and edge cases explicit.
 
+```sh
+python -m unittest discover -s tests -v
+python -m examples.practice_demo
+```
+
 [Repository](https://github.com/jeet-biswas/DSA) · [Study guide](docs/projects/dsa.md) · [Tests](https://github.com/jeet-biswas/DSA/tree/master/tests)
 
 ### JeetGPT — hosted AI chat
