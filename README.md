@@ -121,7 +121,7 @@ A working practice that newer projects follow more fully than early notebooks.
 - **Algorithm fluency:** reasoning about correctness and time/space tradeoffs through Python practice
   in [DSA](https://github.com/jeet-biswas/DSA) and [array patterns](https://github.com/jeet-biswas/array-patterns-python).
 
-[Read my document data and evaluation notes](docs/data-quality.md)
+[Read my document data and evaluation notes](docs/data-quality.md) · [Filewise roadmap](https://github.com/SiddharthaGanguli/multimodal-smart-file-organizer/blob/main/TODO.md)
 
 ## Connect
 
