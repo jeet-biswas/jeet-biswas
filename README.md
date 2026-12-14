@@ -44,6 +44,8 @@ error does not make a saved document look lost.
 
 **Learning library · Python · unittest**
 
+[![DSA tests](https://github.com/jeet-biswas/DSA/actions/workflows/tests.yml/badge.svg)](https://github.com/jeet-biswas/DSA/actions/workflows/tests.yml)
+
 Reusable implementations of binary search, prefix sums, hashing, two pointers,
 sliding windows, sorting, stacks, and queues. The exercises make input assumptions,
 complexity, and edge cases explicit.
