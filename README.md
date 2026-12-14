@@ -83,7 +83,7 @@ Learning exercises and prototypes, described by what the source implements today
 | [Computer vision](docs/projects/computer-vision.md) | OpenCV notebook exercises using pretrained Haar cascade face detectors and bounding-box visualization; detection only, not recognition. | [face_detection](https://github.com/jeet-biswas/face_detection) |
 | [ECG application foundation](docs/projects/ecg-foundation.md) | React/Firebase signup, login, password reset, and Google login, plus a FastAPI scaffold with SQLAlchemy user endpoints; model work is planned. | [ECG_analysis](https://github.com/jeet-biswas/ECG_analysis) |
 | [Unity prototypes](docs/projects/unity.md) | C# exercises in movement, physics, collision handling, and game state: a three-lane endless runner with keyboard and swipe input, [Flappy Bird](https://github.com/jeet-biswas/flappy-bird-game-unity), [Roll a Ball](https://github.com/jeet-biswas/Roll-A-Ball), and a [car game](https://github.com/jeet-biswas/Unity-car-game). | [Endless-Runner-Game](https://github.com/jeet-biswas/Endless-Runner-Game) |
-| [ML fundamentals](docs/projects/ml-fundamentals.md) | Perceptron experiments, decision regions, and Pandas exploration. | [python](https://github.com/jeet-biswas/python) |
+| [ML fundamentals](docs/projects/ml-fundamentals.md) | scikit-learn Perceptron experiments, decision regions, and Pandas exploration. | [python](https://github.com/jeet-biswas/python) |
 
 </details>
 
