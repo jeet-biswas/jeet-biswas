@@ -63,8 +63,8 @@ python -m examples.practice_demo
 
 **Prototype · Streamlit · LangChain · Hugging Face**
 
-A chat interface connected to a hosted language model, with environment-based
-configuration and session history for display. The write-up covers the request
+A chat interface connected to the hosted `Meta-Llama-3-8B-Instruct` model, with
+environment-based configuration and session history for display. The write-up covers the request
 flow, current limitations, and next engineering steps.
 
 [Repository](https://github.com/jeet-biswas/chatbot) · [Implementation notes](docs/projects/chatbot.md)
