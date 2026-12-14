@@ -93,7 +93,7 @@ Tools used across the [project collection](docs/project-index.md):
 
 | Area | Technologies |
 |---|---|
-| Applications and APIs | Python, FastAPI, Streamlit |
+| Applications and APIs | Python, FastAPI, SQLAlchemy, Streamlit |
 | AI integrations and experiments | LangChain, Hugging Face, scikit-learn, Pandas |
 | Computer vision and notebooks | OpenCV, Matplotlib, Jupyter |
 | Web development | JavaScript, React, Vite, Firebase |
