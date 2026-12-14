@@ -70,7 +70,7 @@ flow, current limitations, and next engineering steps.
 - Each reply uses only the current message; earlier messages are shown, not sent.
 - The project integrates an existing model and does not train one.
 
-[Repository](https://github.com/jeet-biswas/chatbot) · [Implementation notes](docs/projects/chatbot.md)
+[Repository](https://github.com/jeet-biswas/chatbot) · [Application source](https://github.com/jeet-biswas/chatbot/blob/main/app.py) · [Implementation notes](docs/projects/chatbot.md)
 
 <details>
 <summary>More projects — array algorithms, computer vision, web foundations, Unity, and ML</summary>
