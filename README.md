@@ -44,8 +44,8 @@ error does not make a saved document look lost.
 
 **Learning library · Python · unittest**
 
-Reusable implementations of binary search, prefix sums, two pointers, sliding
-windows, sorting, stacks, and queues. The exercises make input assumptions,
+Reusable implementations of binary search, prefix sums, hashing, two pointers,
+sliding windows, sorting, stacks, and queues. The exercises make input assumptions,
 complexity, and edge cases explicit.
 
 [Repository](https://github.com/jeet-biswas/DSA) · [Study guide](docs/projects/dsa.md) · [Tests](https://github.com/jeet-biswas/DSA/tree/master/tests)
