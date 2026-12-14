@@ -31,7 +31,8 @@ Each write-up separates what is implemented from what is planned.
 
 Connected TXT, DOCX, and digital PDF extraction to a Drive-backed Chrome extension
 through a local API. The contribution includes account-scoped text previews,
-extraction status, and retries.
+extraction status, and retries. Extraction has its own failure state, so a parser
+error does not make a saved document look lost.
 
 [Project write-up](docs/projects/filewise.md) · [Upstream project](https://github.com/SiddharthaGanguli/multimodal-smart-file-organizer) · [Merged PR #20](https://github.com/SiddharthaGanguli/multimodal-smart-file-organizer/pull/20)
 
