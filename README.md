@@ -10,7 +10,8 @@
 
 I build Python applications that connect documents, data, and model APIs to useful
 interfaces. My work spans document extraction, hosted AI integrations, and
-algorithm implementations, with an emphasis on clear behavior and testable code.
+algorithm implementations, with an emphasis on clear behavior and testable code. I also prototype small
+games in Unity.
 
 [![Profile checks](https://github.com/jeet-biswas/jeet-biswas/actions/workflows/profile-checks.yml/badge.svg)](https://github.com/jeet-biswas/jeet-biswas/actions/workflows/profile-checks.yml)
 
