@@ -67,6 +67,8 @@ A chat interface connected to the hosted `Meta-Llama-3-8B-Instruct` model, with
 environment-based configuration and session history for display. The write-up covers the request
 flow, current limitations, and next engineering steps.
 
+- Each reply uses only the current message; earlier messages are shown, not sent.
+
 [Repository](https://github.com/jeet-biswas/chatbot) · [Implementation notes](docs/projects/chatbot.md)
 
 <details>
