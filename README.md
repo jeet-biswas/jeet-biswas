@@ -106,6 +106,7 @@ Tools used across the [project collection](docs/project-index.md):
 - **Keep components testable:** separate parsing, application logic, and interface state.
 - **Check the boundaries:** use small examples, reference solutions, and edge-case tests.
 - **Preserve provenance:** record where data came from and which version was tested.
+- **Review the result:** look at the actual output, retries, and status labels a user sees.
 - **Document the evidence:** connect implementation claims to source, checks, and known limits.
 
 [Engineering notes and examples](docs/engineering-workflow.md)
