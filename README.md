@@ -96,7 +96,7 @@ Tools used across the [project collection](docs/project-index.md):
 | Applications and APIs | Python, FastAPI, SQLAlchemy, Streamlit |
 | AI integrations and experiments | LangChain, Hugging Face, scikit-learn, NumPy, Pandas |
 | Computer vision and notebooks | OpenCV, Matplotlib, Jupyter |
-| Web development | JavaScript, React, Vite, Firebase |
+| Web development | JavaScript, Chrome extensions, React, Vite, Firebase |
 | Gameplay prototypes | C#, Unity |
 | Development workflow | Git, GitHub Actions, Python unittest |
 
