@@ -105,6 +105,7 @@ Tools used across the [project collection](docs/project-index.md):
 - **Define behavior:** make inputs, expected outputs, and failure states explicit.
 - **Keep components testable:** separate parsing, application logic, and interface state.
 - **Check the boundaries:** use small examples, reference solutions, and edge-case tests.
+- **Preserve provenance:** record where data came from and which version was tested.
 - **Document the evidence:** connect implementation claims to source, checks, and known limits.
 
 [Engineering notes and examples](docs/engineering-workflow.md)
