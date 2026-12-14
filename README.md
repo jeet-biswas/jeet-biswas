@@ -36,6 +36,7 @@ error does not make a saved document look lost.
 
 - Previews are tied to the connected account and document version.
 - The same extractors also run as a standalone command-line JSON workflow.
+- OCR, document classification, and semantic search are later stages.
 
 [Project write-up](docs/projects/filewise.md) · [Upstream project](https://github.com/SiddharthaGanguli/multimodal-smart-file-organizer) · [Merged PR #20](https://github.com/SiddharthaGanguli/multimodal-smart-file-organizer/pull/20)
 
