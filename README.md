@@ -57,7 +57,7 @@ python -m unittest discover -s tests -v
 python -m examples.practice_demo
 ```
 
-[Repository](https://github.com/jeet-biswas/DSA) · [Implementations](https://github.com/jeet-biswas/DSA/tree/master/algorithms) · [Study guide](docs/projects/dsa.md) · [Tests](https://github.com/jeet-biswas/DSA/tree/master/tests)
+[Repository](https://github.com/jeet-biswas/DSA) · [Implementations](https://github.com/jeet-biswas/DSA/tree/master/algorithms) · [Study guide](docs/projects/dsa.md) · [Tests](https://github.com/jeet-biswas/DSA/tree/master/tests) · [Pattern notes](https://github.com/jeet-biswas/DSA/blob/master/docs/PATTERNS.md)
 
 ### JeetGPT — hosted AI chat
 
