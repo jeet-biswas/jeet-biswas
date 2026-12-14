@@ -102,6 +102,8 @@ Tools used across the [project collection](docs/project-index.md):
 
 ## Engineering approach
 
+A working practice that newer projects follow more fully than early notebooks.
+
 - **Define behavior:** make inputs, expected outputs, and failure states explicit.
 - **Keep components testable:** separate parsing, application logic, and interface state.
 - **Check the boundaries:** use small examples, reference solutions, and edge-case tests.
