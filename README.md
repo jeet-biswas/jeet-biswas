@@ -138,7 +138,8 @@ and the behavior you expected. Please leave out tokens, credentials, and private
 The [project index](docs/project-index.md) is generated from reviewed metadata.
 [Automated checks](https://github.com/jeet-biswas/jeet-biswas/actions/workflows/profile-checks.yml)
 validate local links, image descriptions, and SVG assets. Regression tests cover
-the link checker and the project catalog renderer.
+the link checker and the project catalog renderer. The tools use only the Python
+standard library (3.11 or newer):
 
 ```sh
 python -B scripts/render_catalog.py --check
