@@ -130,7 +130,7 @@ For project questions or collaboration discussions, email
 
 Include the project link and what you would like to build or improve. For a bug
 report, open an issue in the relevant repository with steps to reproduce it
-and the behavior you expected.
+and the behavior you expected. Please leave out tokens, credentials, and private data.
 
 <details>
 <summary>About this profile repository</summary>
