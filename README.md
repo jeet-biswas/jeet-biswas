@@ -117,6 +117,7 @@ A working practice that newer projects follow more fully than early notebooks.
 
 - **Document understanding:** extraction workflows, dataset preparation, and evaluation.
 - **Reproducible experiments:** clear label definitions, grouped data splits, and traceable results.
+  A document, its scan, and an edited copy belong in the same split.
 - **Algorithm fluency:** reasoning about correctness and time/space tradeoffs through Python practice.
 
 [Read my document data and evaluation notes](docs/data-quality.md)
