@@ -50,6 +50,8 @@ Reusable implementations of binary search, prefix sums, hashing, two pointers,
 sliding windows, sorting, stacks, and queues. The exercises make input assumptions,
 complexity, and edge cases explicit.
 
+Run from the DSA repository root with Python 3.11 or newer; no packages are needed:
+
 ```sh
 python -m unittest discover -s tests -v
 python -m examples.practice_demo
