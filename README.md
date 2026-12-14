@@ -140,6 +140,12 @@ The [project index](docs/project-index.md) is generated from reviewed metadata.
 validate local links, image descriptions, and SVG assets. Regression tests cover
 the link checker and the project catalog renderer.
 
+```sh
+python -B scripts/render_catalog.py --check
+python -B scripts/check_profile.py
+python -B -m unittest discover -s tests -v
+```
+
 [Editing and validation guide](docs/profile-maintenance.md)
 
 Last reviewed: December 2026.
