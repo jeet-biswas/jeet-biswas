@@ -75,6 +75,8 @@ flow, current limitations, and next engineering steps.
 <details>
 <summary>More projects — array algorithms, computer vision, web foundations, Unity, and ML</summary>
 
+Learning exercises and prototypes, described by what the source implements today.
+
 | Project | Implemented scope | Source |
 |---|---|---|
 | Array patterns | 486 array algorithms in Python with explanations, complexity notes, and 1458 deterministic tests. | [array-patterns-python](https://github.com/jeet-biswas/array-patterns-python) |
