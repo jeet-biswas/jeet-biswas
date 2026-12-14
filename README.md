@@ -34,6 +34,8 @@ through a local API. The contribution includes account-scoped text previews,
 extraction status, and retries. Extraction has its own failure state, so a parser
 error does not make a saved document look lost.
 
+- Previews are tied to the connected account and document version.
+
 [Project write-up](docs/projects/filewise.md) · [Upstream project](https://github.com/SiddharthaGanguli/multimodal-smart-file-organizer) · [Merged PR #20](https://github.com/SiddharthaGanguli/multimodal-smart-file-organizer/pull/20)
 
 ### DSA — algorithms and problem solving
